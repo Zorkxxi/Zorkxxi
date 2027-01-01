@@ -3,7 +3,7 @@
 <p align="center">
   <b>Senior PHP Backend Developer</b><br/>
   1C-Bitrix · Bitrix24 · Laravel<br/>
-  19+ лет в разработке · 60+ коммерческих проектов · 9 сертификатов 1С-Битрикс<br/>
+  19+ лет в разработке · 150+ коммерческих проектов · 9 сертификатов 1С-Битрикс<br/>
   <i>Full-cycle backend developer: from architecture to production and support.</i>
 </p>
 
